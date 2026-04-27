@@ -1,0 +1,13 @@
+fi
+exit 0
+echo "sum is $sum "
+done
+shift
+sum=`expr $sum + $1`
+do
+while [ $# -gt 0 ]
+sum=0
+else
+echo "syntax <$0><no1>..."
+then
+if [ $# -lt 2 ]
